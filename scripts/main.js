@@ -153,7 +153,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     
     // Show modal on page load
-    showContactModal();
+    // Keep the portfolio focused on its content; visitors can open this form from "Hire Me".
     
     // Reopen modal with "Hire Me" button
     const openContactModalBtn = document.getElementById('openContactModal');
